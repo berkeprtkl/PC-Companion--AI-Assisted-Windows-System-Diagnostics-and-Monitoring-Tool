@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+release-final/
+.env
+*.db
+*.db-wal
+*.db-shm
+PC_Companion_Graduation_Project_Report_Final.docx
+PC_Companion_Graduation_Project_Report_Final.pdf
+src.zip
